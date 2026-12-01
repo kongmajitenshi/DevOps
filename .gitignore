@@ -4,3 +4,4 @@ week04/restore-check/
 .env
 secret.yaml
 guestbook/k8s/secret.yaml
+__pycache__/
